@@ -1,1 +1,1 @@
-Welcome to the Classic-Start wiki!
+Welcome to the Classic Start wiki!
