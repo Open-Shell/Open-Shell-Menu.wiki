@@ -16,4 +16,5 @@ Reading Localization.rtf, I (@Xenhat) found a few things:
 
 Using Japanese as example. you need to modify the section titled `[ja-JP] - Japanese (Japan)`:
 ![image](https://user-images.githubusercontent.com/980408/41831686-79692174-7816-11e8-8731-0e648104e505.png)
- etc
+
+Please confirm no localization fork exists for the language you want to improve, then fork the repository, commit your changes and submit a pull request for us to review/test your update.
