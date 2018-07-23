@@ -1,4 +1,4 @@
-Reading Localization.rtf, I (@Xenhat) found a few things:
+Reading [Localization.rtf](https://github.com/passionate-coder/Classic-Start/blob/master/ClassicStartLoc/English/Localization.rtf), I (@Xenhat) found a few things:
 
 - We do not have a CSV -> DLL converter (Ivo *used to* accept <lang>.csv and created a DLL from that).
 - DLL editing is only *one* of the supported translation methods
