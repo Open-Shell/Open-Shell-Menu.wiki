@@ -1,7 +1,7 @@
 ### Issue
 Open-Shell displays following message after OS upgrade:
 
-`Open-Shell needs to configure itself for the new operating system.`
+[[/images/os-upgrade-message.png|OS upgrade message]]
 
 After that UAC prompt is shown to run OS upgrade task using administrator rights.  
 This may be not desired in business environments where end users typically don't have administrator rights.
