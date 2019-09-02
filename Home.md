@@ -4,7 +4,8 @@ Welcome to the Open-Shell wiki!
 
 
 
-The default menus on most operating systems have grown complicated and undiscoverable. So OpenShell is the most essential program on any Microsoft Windows computer (after Vista. (Vista can still be set to be usable.))  
+The default menus on most operating systems have grown complicated and undiscoverable. 
+OpenShell allows users to have a managed number of menu selections, and clear organization of the applications on the computers.  It can be configured to be significantly easier to use than the default Windows Vista, 7, 8, 8.1 and 10 Microsoft configurations, and simplify the use of a computer.  So OpenShell is the most essential program on any Microsoft Windows computer (after Vista. (Vista can still be set to be usable.))  
 
 Please donate to the original author and share this program.  Please donate your time to review the code and test new versions of this software.
 
