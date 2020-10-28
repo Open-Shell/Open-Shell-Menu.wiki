@@ -18,7 +18,7 @@ Note that at least Open-Shell 4.4.138 is required.
 
 Eventually scheduled task can be created (prior to OS upgrade) to run the command on every boot with system rights:
 
-`schtasks /Create /RU "NT AUTHORITY\SYSTEM" /SC ONSTART /TN "Open-Shell OS updgrade check" /TR "%ProgramFiles%\Open-Shell\StartMenu.exe -upgrade -silent"`
+`schtasks /Create /RU "NT AUTHORITY\SYSTEM" /SC ONSTART /TN "Open-Shell OS updgrade check" /TR "'%ProgramFiles%\Open-Shell\StartMenu.exe' -upgrade -silent"`
 
 Note that if there was no OS version change the command does nothing and quickly ends.
 
