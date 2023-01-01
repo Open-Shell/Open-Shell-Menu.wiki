@@ -1,15 +1,35 @@
-Welcome to the Open-Shell wiki!
+## Welcome to the Open-Shell wiki!
 
-[>>> Click here to view all Wiki pages <<<](https://github.com/Open-Shell/Open-Shell-Menu/wiki/_pages)
-
-
-
-The default menus on most operating systems have grown complicated and undiscoverable. 
-OpenShell allows users to have a managed number of menu selections, and clear organization of the applications on the computers.  It can be configured to be significantly easier to use than the default Windows Vista, 7, 8, 8.1 and 10 Microsoft configurations, and simplify the use of a computer.  So OpenShell is the most essential program on any Microsoft Windows computer (after Vista. (Vista can still be set to be usable.))  
-
-Please donate to the original author and share this program.  Please donate your time to review the code and test new versions of this software.
-
-Please submit requests to Microsoft to include it as the default and standard menu system.
-Thank you, Microsoft, for hosting GitHub.
+**[Click here to view all Wiki pages](https://github.com/Open-Shell/Open-Shell-Menu/wiki/_pages)**
 
 
+### Open-Shell Menu
+
+Open-Shell Menu is a Start menu replacement for modern versions of Windows. It includes three styles: Classic, Two columns, and Windows 7. Each style has a different layout that allows you to customize your Start menu as you wish.
+
+**Here are some of the features included in Open-Shell Menu:**
+ - Full customization of your preferred shortcuts and links
+ - Cascading menus for folders and programs list
+ - Keyboard navigation for programs
+ - Customizable search parameters
+ - Skinning for Taskbar and Start menu
+
+
+### Classic Explorer
+
+Classic Explorer is an extension for Windows Explorer that restores features from classic Windows versions, including the toolbar and status bar. It also allows you to customize the appearance and behavior of different parts of the interface.
+
+**Here are some of the features included in Classic Explorer:**
+ - Classic toolbar with fully customizable commands
+ - Status bar with file size and disk space
+ - True folder path (no breadcrumbs)
+ - Customizable navigation pane
+
+
+### Classic IE
+
+Classic IE is a small plugin for Internet Explorer that restores features from previous versions.
+
+**Here are some of the features included in Classic IE:**
+ - Caption in title bar for displaying the full site name
+ - Security zone and progress bar in status bar
