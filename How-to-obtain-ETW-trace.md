@@ -9,7 +9,7 @@
 * Open elevated administrator console
 * Run `wpr -start GeneralProfile` to start tracing
 * Replicate scenario
-* Run `wpr -stop trace.etl` to stop tracing
+* Run `wpr -stop trace.etl -skipPdbGen` to stop tracing
 * Upload resulting `trace.etl` (eventually compressed with password) to some cloud storage
 
 Note that ETW trace may contain potentially sensitive information. So it is not recommended to share it publicly.  
