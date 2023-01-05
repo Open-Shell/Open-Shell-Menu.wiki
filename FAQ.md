@@ -12,9 +12,7 @@ To safely uninstall Open-Shell, follow these steps:
 6. If you installed any additional skins for the Start menu, you can delete them manually.
 
 #### How do I disable auto-update?
-The Open-Shell update component regularly checks if there is a new version of Open-Shell and will show a notification.
-
-To disable the automatic check first run Open-Shell Update from the Open-Shell folder in the Start menu Programs list. Then uncheck "Automatically check for new versions".
+The Open-Shell update component regularly checks if there is a new version of Open-Shell and will show a notification.To disable the automatic check, run Open-Shell Update from the Open-Shell folder in the Start menu Programs list and uncheck "Automatically check for new versions".
 
 You can also completely uninstall the update feature. Run the Open-Shell installer, select Change, then remove the Open-Shell Update component.
 
@@ -51,8 +49,8 @@ You can customize the Explorer toolbar from the **Toolbar Buttons** tab in the C
 **Windows 8/10:** The status bar is implemented by Open-Shell. Enable/disable it from the Status Bar tab in the Classic Explorer settings.
 You may want to disable the built-in status bar from Explorer's Folder Options dialog. The setting is in the View tab of the File Explorer ribbon.
 
-#### Does Open-Shell add the Up button to the system SaveAs or Open dialogs?
-No. The SaveAs and Open dialogs are controlled by their respective applications - Notepad, Word, Photoshop, etc. Here's just a few of the problems with implementing this feature:
+#### Does Open-Shell add the Up button to the system Save As or Open dialogs?
+No. The Save As and Open dialogs are controlled by their respective applications - Notepad, Word, Photoshop, etc. Here's just a few of the problems with implementing this feature:
  - Every application is unique. There is no way to ensure stable work for arbitrary applications. Often applications take steps to customize their dialogs, and this could conflict with Open-Shell's code.
  - Doing anything like this is a guaranteed way to get an endless list of compatibility bugs, and Open-Shell cannot test compatibility with every existing program.
  - Injecting code into external applications in this way is likely to be flagged by antivirus software as malicious. This could also negatively impact performance.
