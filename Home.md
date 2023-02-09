@@ -1,6 +1,15 @@
-## Welcome to the Open-Shell wiki!
+## Welcome to the Open-Shell Wiki!
+
 
 **[Click here to view all Wiki pages](https://github.com/Open-Shell/Open-Shell-Menu/wiki/_pages)**
+
+Open-Shell is a collection of utilities for modern versions of Windows. It restores many features from classic versions, along with adding extensive customizability.
+
+Open-Shell includes three major components:
+
+ - [Open-Shell Menu](#Open-Shell-Menu)
+ - [Classic Explorer](#Classic-Explorer)
+ - [Classic IE](#Classic-IE)
 
 
 ### Open-Shell Menu
